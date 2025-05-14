@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Motsepe
 - 👀 I’m interested in programming,data analytics 
-- 🌱 I’m currently doing my 2nd year in Information Technology
+- 🌱 I’m currently doing my 3rd year in Information Technology
 - 💞️ I’m looking to collaborate on python,javascript projects
 - 📫 How to reach me:Motsepe Masalesa on LinkedIN 
 - 😄 Pronouns: he/him
